@@ -1,0 +1,21 @@
+# 환경 변수 및 시크릿 / 키 파일
+.env
+.env.*
+*.env
+*.pem
+*.key
+*.p12
+*.pfx
+*.crt
+*secret*
+*secrets*
+credentials.json
+service-account*.json
+
+# OS 및 에디터 임시 파일
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+*.swo
